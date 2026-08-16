@@ -400,7 +400,82 @@
 
     </div>
 
-  </section>
+  </section><section id="booking" style="padding: 60px 7%; background: #fff8fc;">
+
+  <div class="title">
+    <h2>Book Your Service</h2>
+    <p>Enter your details and confirm your booking on WhatsApp.</p>
+  </div>
+
+  <div style="max-width: 600px; margin: auto; background: white; padding: 28px; border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.08);">
+
+    <label>Your Name</label>
+    <input id="bookingName" type="text" placeholder="Enter your name"
+      style="width:100%; padding:13px; margin:8px 0 18px; border:1px solid #ddd; border-radius:8px;">
+
+    <label>Choose Service</label>
+    <select id="bookingService"
+      style="width:100%; padding:13px; margin:8px 0 18px; border:1px solid #ddd; border-radius:8px;">
+      <option value="Relaxation Massage - ₹1,999 - 1 hour 15 minutes">
+        Relaxation Massage — ₹1,999 — 1 hour 15 minutes
+      </option>
+      <option value="Head Massage - ₹499 - 35 minutes">
+        Head Massage — ₹499 — 35 minutes
+      </option>
+      <option value="Full Body Massage - ₹2,999 - 1 hour 45 minutes">
+        Full Body Massage — ₹2,999 — 1 hour 45 minutes
+      </option>
+    </select>
+
+    <label>Preferred Date</label>
+    <input id="bookingDate" type="date"
+      style="width:100%; padding:13px; margin:8px 0 18px; border:1px solid #ddd; border-radius:8px;">
+
+    <label>Preferred Time</label>
+    <input id="bookingTime" type="time"
+      style="width:100%; padding:13px; margin:8px 0 18px; border:1px solid #ddd; border-radius:8px;">
+
+    <label>Location / Area in Varanasi</label>
+    <input id="bookingLocation" type="text" placeholder="Example: Lanka, Sigra"
+      style="width:100%; padding:13px; margin:8px 0 18px; border:1px solid #ddd; border-radius:8px;">
+
+    <button onclick="sendBookingToWhatsApp()"
+      style="width:100%; padding:15px; border:0; border-radius:10px; background:#a21caf; color:white; font-size:16px; font-weight:bold;">
+      💬 Confirm Booking on WhatsApp
+    </button>
+
+  </div>
+</section>
+
+<script>
+function sendBookingToWhatsApp() {
+
+  const name = document.getElementById("bookingName").value.trim();
+  const service = document.getElementById("bookingService").value;
+  const date = document.getElementById("bookingDate").value;
+  const time = document.getElementById("bookingTime").value;
+  const location = document.getElementById("bookingLocation").value.trim();
+
+  if (!name || !date || !time || !location) {
+    alert("Please fill Name, Date, Time and Location.");
+    return;
+  }
+
+  const message =
+    "Hello BC Service 👋%0A%0A" +
+    "New Booking Request%0A" +
+    "Name: " + encodeURIComponent(name) + "%0A" +
+    "Service: " + encodeURIComponent(service) + "%0A" +
+    "Date: " + encodeURIComponent(date) + "%0A" +
+    "Time: " + encodeURIComponent(time) + "%0A" +
+    "Location: " + encodeURIComponent(location);
+
+  window.open(
+    "https://wa.me/918004320406?text=" + message,
+    "_blank"
+  );
+}
+</script>
 
 
   <!-- Why Us -->
