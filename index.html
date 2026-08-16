@@ -1,67 +1,481 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Saheli Wellness | Varanasi</title>
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#fff8fb;color:#241b24}
-nav{padding:18px 6%;background:white;display:flex;justify-content:space-between;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #0001}
-.logo{font-size:24px;font-weight:800;color:#a21caf}
-nav a{color:#333;text-decoration:none;margin-left:15px}
-.hero{padding:65px 7%;background:linear-gradient(135deg,#fce7f3,#fff);display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.tag{color:#a21caf;font-weight:bold}
-h1{font-size:clamp(40px,6vw,65px);line-height:1.05;margin:15px 0}
-.pink{color:#a21caf}.hero p{font-size:18px;line-height:1.7;color:#6b5b68}
-.btn{display:inline-block;padding:14px 20px;border-radius:12px;text-decoration:none;font-weight:bold;border:0}
-.primary{background:#a21caf;color:white}
-.box,.card,.step,form{background:white;padding:25px;border-radius:20px;box-shadow:0 8px 30px #0000000b}
-section{padding:55px 7%}.title{text-align:center;margin-bottom:30px}.title h2{font-size:34px}
-.grid,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card h3{font-size:21px}.price{color:#a21caf;font-weight:bold;font-size:19px}
-.num{color:#a21caf;font-size:24px;font-weight:bold}
-form{max-width:650px;margin:auto}
-input,select,textarea{width:100%;padding:13px;margin:7px 0 15px;border:1px solid #ddd;border-radius:10px;font:inherit}
-textarea{min-height:80px}
-footer{padding:30px 7%;background:white;color:#6b5b68}
-@media(max-width:700px){.hero,.grid,.steps{grid-template-columns:1fr}.links{display:none}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BC Service | Home Wellness | Varanasi</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #333;
+      background: #fff8fc;
+      line-height: 1.6;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: white;
+      padding: 16px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+      color: #a21caf;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: 600;
+    }
+
+    .hero {
+      padding: 70px 7%;
+      background: linear-gradient(135deg, #fff0fa, #fce7f3);
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .tag {
+      color: #a21caf;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(40px, 6vw, 64px);
+      line-height: 1.05;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .pink {
+      color: #a21caf;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 650px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .box h2 {
+      margin-bottom: 15px;
+    }
+
+    .box p {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .primary {
+      background: #a21caf;
+      color: white;
+    }
+
+    .primary:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    section {
+      padding: 65px 7%;
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .title h2 {
+      font-size: 34px;
+      color: #222;
+      margin-bottom: 8px;
+    }
+
+    .title p {
+      color: #666;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+      border: 1px solid #f3d8ee;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 14px;
+      color: #222;
+    }
+
+    .duration {
+      color: #666;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-size: 26px;
+      font-weight: 800;
+      color: #a21caf;
+      margin-bottom: 20px;
+    }
+
+    .why {
+      background: white;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .why-card {
+      padding: 25px;
+      border-radius: 16px;
+      background: #fff5fb;
+      text-align: center;
+    }
+
+    .why-card .icon {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .why-card h3 {
+      margin-bottom: 7px;
+    }
+
+    .contact {
+      text-align: center;
+      background: linear-gradient(135deg, #fce7f3, #fff0fa);
+    }
+
+    .contact h2 {
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .contact p {
+      margin-bottom: 22px;
+      color: #555;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 800px) {
+      nav {
+        padding: 14px 5%;
+      }
+
+      nav a {
+        margin-left: 8px;
+        font-size: 14px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 50px 6%;
+      }
+
+      section {
+        padding: 50px 6%;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      .logo {
+        font-size: 21px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<nav>
-<div class="logo">Saheli Wellness</div>
-<div class="links">
-<a href="#services">Services</a>
-<a<a href="https://wa.me/918004320406">Book Now</a> >Book Now</a>
-</div>
-</nav>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">BC Service</div>
 
-<header class="hero">
-<div>
-<div class="tag">VARANASI • HOME WELLNESS</div>
-<h1>Relax. Recharge.<br><span class="pink">At Home.</span></h1>
-<p>Professional, women-focused wellness massage services at your home in Varanasi. Easy booking, clear pricing and verified professionals.</p>
-<a class="btn primary" href="https://wa.me/918004320406?text=Hello%20BC%20Service%2C%20mujhe%20home%20wellness%20service%20book%20karni%20hai." target="_blank">Book a Massage</a>
-</div>
+    <div>
+      <a href="#services">Services</a>
+      <a href="#contact">Book Now</a>
+    </div>
+  </nav>
 
-<div class="box">
-<h2>Why Saheli?</h2>
-<p>🛡️ Verified professionals</p>
-<p>🏠 Convenient home visits</p>
-<p>💳 Clear pricing</p>
-<p>📞 Booking support</p>
-<p><small>Professional wellness service only.</small></p>
-</div>
-</header>
 
-<section id="services">
-<div class="title">
-<h2>Massage Services</h2>
-<p>Choose your preferred wellness session.</p>
-</div>
+  <!-- Hero -->
+  <header class="hero">
 
-<div class="grid">
-<div class="card">
-<h3>💆‍♀️ Relaxation Massage</h
+    <div>
+      <div class="tag">VARANASI • HOME WELLNESS</div>
+
+      <h1>
+        Relax.<br>
+        Recharge.<br>
+        <span class="pink">At Home.</span>
+      </h1>
+
+      <p>
+        Professional home wellness massage services in Varanasi.
+        Choose your preferred service, check the price and book
+        conveniently through WhatsApp.
+      </p>
+
+      <a
+        class="btn primary"
+        href="https://wa.me/918004320406?text=Hello%20BC%20Service%2C%20mujhe%20home%20wellness%20service%20book%20karni%20hai."
+        target="_blank">
+        Book a Massage
+      </a>
+    </div>
+
+
+    <div class="box">
+      <h2>Why BC Service?</h2>
+
+      <p>🛡️ Verified professionals</p>
+      <p>🏠 Convenient home visits</p>
+      <p>💳 Clear pricing</p>
+      <p>📞 WhatsApp booking support</p>
+
+      <p>
+        <small>
+          Professional wellness service with convenient booking.
+        </small>
+      </p>
+    </div>
+
+  </header>
+
+
+  <!-- Services -->
+  <section id="services">
+
+    <div class="title">
+      <h2>Massage Services</h2>
+      <p>Choose your preferred wellness session.</p>
+    </div>
+
+
+    <div class="grid">
+
+      <!-- Relaxation -->
+      <div class="card">
+
+        <h3>💆 Relaxation Massage</h3>
+
+        <p class="duration">
+          Duration: 1 hour 15 minutes
+        </p>
+
+        <p class="price">
+          ₹1,999
+        </p>
+
+        <a
+          class="btn primary"
+          href="https://wa.me/918004320406?text=Hello%20BC%20Service%2C%20mujhe%20Relaxation%20Massage%20book%20karna%20hai.%20Price%3A%20%E2%82%B91%2C999.%20Please%20booking%20details%20bataye."
+          target="_blank">
+          Book Now
+        </a>
+
+      </div>
+
+
+      <!-- Head -->
+      <div class="card">
+
+        <h3>💆 Head Massage</h3>
+
+        <p class="duration">
+          Duration: 35 minutes
+        </p>
+
+        <p class="price">
+          ₹499
+        </p>
+
+        <a
+          class="btn primary"
+          href="https://wa.me/918004320406?text=Hello%20BC%20Service%2C%20mujhe%20Head%20Massage%20book%20karna%20hai.%20Price%3A%20%E2%82%B9499.%20Please%20booking%20details%20bataye."
+          target="_blank">
+          Book Now
+        </a>
+
+      </div>
+
+
+      <!-- Full Body -->
+      <div class="card">
+
+        <h3>💆 Full Body Massage</h3>
+
+        <p class="duration">
+          Duration: 1 hour 45 minutes
+        </p>
+
+        <p class="price">
+          ₹2,999
+        </p>
+
+        <a
+          class="btn primary"
+          href="https://wa.me/918004320406?text=Hello%20BC%20Service%2C%20mujhe%20Full%20Body%20Massage%20book%20karna%20hai.%20Price%3A%20%E2%82%B92%2C999.%20Please%20booking%20details%20bataye."
+          target="_blank">
+          Book Now
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Why Us -->
+  <section class="why">
+
+    <div class="title">
+      <h2>Why Choose BC Service?</h2>
+      <p>Simple, convenient and transparent booking.</p>
+    </div>
+
+    <div class="why-grid">
+
+      <div class="why-card">
+        <div class="icon">🛡️</div>
+        <h3>Professional</h3>
+        <p>Professional wellness service.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">🏠</div>
+        <h3>Home Visit</h3>
+        <p>Convenient service at your location.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">💰</div>
+        <h3>Clear Pricing</h3>
+        <p>Service prices are shown clearly.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">💬</div>
+        <h3>Easy Booking</h3>
+        <p>Book directly through WhatsApp.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+
+    <h2>Ready to Book?</h2>
+
+    <p>
+      WhatsApp par message karke apni preferred service aur
+      booking time discuss karein.
+    </p>
+
+    <a
+      class="btn primary"
+      href="https://wa.me/918004320406?text=Hello%20BC%20Service%2C%20mujhe%20massage%20booking%20karni%20hai.%20Please%20available%20time%20bataye."
+      target="_blank">
+      💬 Book on WhatsApp
+    </a>
+
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+
+    <p><strong>BC Service</strong></p>
+
+    <p>
+      Home Wellness Services • Varanasi
+    </p>
+
+    <p>
+      © 2026 BC Service. All rights reserved.
+    </p>
+
+  </footer>
+
+</body>
+</html>
